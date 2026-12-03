@@ -1,44 +1,62 @@
-# ProF4
-Fase 4-componente practico-practicas simuladas
+Phase 4 — Practical Component — Simulated Practice Exercises
 
-Programación — Código 213023A_2204
-UNAD
-Duitama 2026
-Walter Oswaldo Galvis Castellanos
+Programming — Code 213023A_2204 | UNAD Duitama — 2026
 
-Descripción del Proyecto
-Este trabajo consiste en el desarrollo de un sistema integral orientado a objetos para la empresa **Software FJ**. por medio de la aplicación se busca gestionar el registro de clientes, la administración de servicios y la creación y control de reservas, todo en lenguaje Python.
+ Walter Oswaldo Galvis Castellanos
 
-la idea es no utiliza motores de bases de datos, Toda la gestión de la información se va a hacer mediante objetos y listas en memoria. Para el registro de eventos y errores del sistema, se emplea un archivo de texto plano que almacena un historial con fecha y hora de cada suceso.
+---
 
-Objetivos
-- Aplicar los principios de la programación orientada a objetos: la abstracción, herencia, encapsulación y polimorfismo.
-- Implementar manejo avanzado de excepciones para garantizar la estabilidad y robustez de la aplicación.
-- Desarrollar trabajo en grupo de acuerdo al uso de repositorios en GitHub.
+Project Description
 
-Funcionalidades Principales
+This project consists of the development of a comprehensive object-oriented system for the company Software FJ. Through this application, the goal is to manage client registration, service administration, and the creation and control of reservations — all built using the Python programming language.
 
-Gestión de Clientes
-- Registro de clientes por nombre, correo y teléfono.
-- Protección de los datos encapsulandolos.
+The system does **not** use database engines. All information management is carried out entirely using objects and in-memory lists. For logging system events and errors, a plain text file is used to store a history including the date and time of each occurrence.
 
-Gestión de Servicios
-El sistema ofrece tres servicios, cada uno con su lógica de cálculo de costos:
+---
 
-| Tipo de Servicio | Descripción | Fórmula de Costo |
+Objectives
+
+- Apply the principles of Object-Oriented Programming: **abstraction, inheritance, encapsulation, and polymorphism**.
+- Implement advanced exception handling to ensure application stability and robustness.
+- Develop group work practices through the use of GitHub repositories.
+
+---
+
+## Main Features
+
+Client Management
+
+- Register clients by name, email, and phone number.
+- Protect client data through **encapsulation**.
+
+Service Management
+
+The system offers three types of services, each with its own cost calculation logic:
+
+Table
+
+| Service Type | Description | Cost Formula |
 | --- | --- | --- |
-| **Reserva de Sala** | Espacios físicos para reuniones y eventos | Precio base × horas — descuento opcional |
-| **Alquiler de Equipo** | Proyectores, portátiles y dispositivos | Precio base × horas × 1.10 (recargo 10%) |
-| **Asesoría Especializada** | Consultoría profesional con especialistas | Precio base × horas × 1.19 (IVA 19%) |
+| **Room Reservation** | Physical spaces for meetings and events | Base price × hours − optional discount |
+| **Equipment Rental** | Projectors, laptops, and devices | Base price × hours × 1.10 (10% surcharge) |
+| **Specialized Consulting** | Professional consulting with specialists | Base price × hours × 1.19 (19% tax included) |
 
-Gestión de Reservas
-- Creación de reservas enlazando un cliente ya registrado con un servicio.
-- Confirmación de reservas con cálculo automático del costo final.
-- Cancelación de reservas con validación de estado.
-- Control de estados: Pendiente → Confirmado → Cancelado.
+### Reservation Management
 
-Manejo de Errores y Eventos
-- Excepciones personalizadas para identificar claramente cada tipo de error.
-- Bloques `try/except`, `try/except/else` y `try/except/finally` para el control de flujo ante fallos.
-- Encadenamiento de excepciones para conservar el origen de los errores.
-- Registro automático de todos los eventos y errores en el archivo `registro_eventos.txt`.
+- Create reservations by linking a registered client with an available service.
+- Confirm reservations with automatic final cost calculation.
+- Cancel reservations with status validation.
+- Status control: **Pending → Confirmed → Cancelled**.
+
+### Error and Event Handling
+
+- **Custom exceptions** to clearly identify each type of error.
+- Use of `try/except`, `try/except/else`, and `try/except/finally` blocks for flow control in the event of failures.
+- **Exception chaining** to preserve the original cause of errors.
+- Automatic logging of all events and errors to the file `registro_eventos.txt`.
+
+  ### Walter 1 — Base Structure and Client Class
+- Defined the abstract class Entity as the base for all system elements
+- Implemented the Client class with protected attributes
+- Added data validation for name, email, and phone
+- Used encapsulation with read-only properties
