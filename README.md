@@ -61,3 +61,32 @@ Key concepts applied: Custom Exceptions, Error Handling, Exception Chaining, Fil
 
 **Commit message:**
 Contribution Walter 3 — Exceptions and logging system
+
+Walter 4 — Reservations, Integration and Test Operations
+Branch: `walter-4`
+
+Contributions:
+- Developed the `Reservation` class with attributes for client, service, duration, and status
+- Implemented the `confirm()` method — validates availability, calculates final cost, and handles all error scenarios
+- Implemented the `cancel()` method — validates that only confirmed reservations can be cancelled
+- Created status constants: Pending → Confirmed → Cancelled
+- Developed the `ManagementSystem` class — main controller with in-memory lists for data storage
+- Implemented methods: `register_client()`, `register_service()`, `create_reservation()`
+- Designed and executed **10 test operations** covering both success and error scenarios:
+  - Op 1: Register valid client
+  - Op 2: Register client with invalid email
+  - Op 3: Register second valid client
+  - Op 4: Create Room service
+  - Op 5: Create Equipment service
+  - Op 6: Create Consulting service
+  - Op 7: Create and confirm successful reservation
+  - Op 8: Attempt reservation with invalid duration
+  - Op 9: Cancel a confirmed reservation
+  - Op 10: Attempt to cancel a pending reservation
+- Verified system stability — application continues running after every error
+- Final verification of all modules working together
+
+Key concepts applied: Class Integration, State Control, Validation, Unit Testing, System Robustness
+
+Commit message:
+Contribution Walter 4 — Reservations, tests and final integration
