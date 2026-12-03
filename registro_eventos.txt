@@ -1,0 +1,14 @@
+[2026-12-03 16:30:00] [INFO] ===== SYSTEM STARTED — Software FJ =====
+[2026-12-03 16:30:01] [INFO] Client registered: Maria Lopez
+[2026-12-03 16:30:02] [ERROR] Failed attempt to register client 'Carlos Perez': Email does not have a valid format
+[2026-12-03 16:30:03] [INFO] Client registered: Juan Ramirez
+[2026-12-03 16:30:04] [INFO] Service registered: Meeting Room A
+[2026-12-03 16:30:05] [INFO] Service registered: 4K Projector
+[2026-12-03 16:30:06] [INFO] Service registered: Legal Consulting
+[2026-12-03 16:30:07] [INFO] Reservation created — Client: Maria Lopez | Service: Meeting Room A
+[2026-12-03 16:30:08] [INFO] Reservation confirmed — Client: Maria Lopez | Service: Meeting Room A | Cost: $150,000.00
+[2026-12-03 16:30:09] [INFO] Process finished for Reservation #3
+[2026-12-03 16:30:10] [ERROR] Confirmation failed: Duration must be greater than zero hours
+[2026-12-03 16:30:11] [INFO] Process finished for Reservation #4
+[2026-12-03 16:30:12] [INFO] Reservation cancelled — Client: Maria Lopez | Service: Meeting Room A
+[2026-12-03 16:30:13] [ERROR] Cancellation failed: Only confirmed reservations can be cancelled
