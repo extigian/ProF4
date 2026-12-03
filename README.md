@@ -70,6 +70,23 @@ Gestión de Reservas
 - Cancelación de reservas con validación de estado.
 - Control de estados: Pendiente → Confirmado → Cancelado.
 
+- ### Walter 2 — Services and Polymorphism
+**Branch:** `walter-2`
+
+**Contributions:**
+- Defined the abstract class `Service` with common attributes and methods
+- Developed `RoomService` class — calculates cost without surcharges
+- Developed `EquipmentService` class — adds 10% surcharge to base cost
+- Developed `ConsultingService` class — includes 19% tax in final cost
+- Implemented `calculate_cost()` method with optional discount parameter in all three services
+- Applied polymorphism — each service implements the same method with its own logic
+- Method overloading — using default parameters
+
+**Key concepts applied:** Inheritance, Polymorphism, Method Overloading
+
+**Commit message:**
+Contribution Walter 2 — Services and polymorphism
+
 Manejo de Errores y Eventos
 - Excepciones personalizadas para identificar claramente cada tipo de error.
 - Bloques `try/except`, `try/except/else` y `try/except/finally` para el control de flujo ante fallos.
