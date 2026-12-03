@@ -42,3 +42,22 @@ Manejo de Errores y Eventos
 - Bloques `try/except`, `try/except/else` y `try/except/finally` para el control de flujo ante fallos.
 - Encadenamiento de excepciones para conservar el origen de los errores.
 - Registro automático de todos los eventos y errores en el archivo `registro_eventos.txt`.
+
+  Walter 3 — Custom Exceptions and Event Logging
+  Branch: `walter-3`
+
+Contributions:
+Created the base exception class `SystemError` inherited by all custom errors
+- Implemented `InvalidDataError` — raised when input validation fails
+- Implemented `InvalidReservationError` — raised when reservation operations fail
+- Implemented `ServiceNotAvailableError` — raised when a service is unavailable
+- Developed the `register_log()` function — writes timestamped events to `registro_eventos.txt`
+- Implemented `try/except` blocks in client and service registration methods
+- Used `try/except/else` — executes only when no exceptions occur
+- Used `try/except/finally` — always executes regardless of errors
+- Applied exception chaining using `raise ... from` to preserve original error context
+
+Key concepts applied: Custom Exceptions, Error Handling, Exception Chaining, File I/O
+
+**Commit message:**
+Contribution Walter 3 — Exceptions and logging system
